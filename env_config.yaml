@@ -1,0 +1,7 @@
+game_path: "/root/immortal_suffering/immortal_suffering_linux_build.x86_64" # str,  # Path to the Unity executable
+port: 5005 # int,  # Port number for the Unity environment and python api to communicate
+time_scale: 1.0 # float,  # Speed of the simulation, maximum 2.0
+seed: 42 # int,  # Seed that controls enemy spawn
+width: 720 # int = 720,  # Visualized game screen width
+height: 480 # int = 480,  # Visualized game screen height
+verbose: False # bool = False,  # Whether to print logs
